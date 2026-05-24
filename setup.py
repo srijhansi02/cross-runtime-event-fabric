@@ -6,12 +6,15 @@ except ImportError:
     def find_packages():
         return []
 
+with open("README.md", encoding="utf-8") as f:
+    long_description = f.read()
+
 setup(
     name="cross-runtime-event-fabric",
     version="1.0.0",
     author="K E Sri Jhansi",
     description="An ultra-low latency kernel-level IPC event fabric for Node.js and Python microservices.",
-    long_description=open("README.md", encoding="utf-8").read(),
+    long_description=long_description,
     long_description_content_type="text/markdown",
     url="https://github.com/yourusername/cross-runtime-event-fabric",
     packages=find_packages(),
