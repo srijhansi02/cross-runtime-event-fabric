@@ -1,0 +1,23 @@
+{
+  "name": "@srijhansike/sri-jhansi-event-fabric",
+  "version": "1.0.0",
+  "description": "Ultra-low latency kernel-level inter-process communication event fabric for Node.js and Python.",
+  "main": "./sdk/node/index.js",
+  "bin": {
+    "event-fabric": "bin/fabric-cli.js"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "keywords": [
+    "ipc",
+    "named-pipes",
+    "unix-sockets",
+    "microservices",
+    "performance",
+    "platform-engineering"
+  ],
+  "author": "K E Sri Jhansi",
+  "license": "MIT",
+  "dependencies": {}
+}

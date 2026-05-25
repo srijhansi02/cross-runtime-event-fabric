@@ -1,0 +1,44 @@
+Metadata-Version: 2.4
+Name: cross-runtime-event-fabric
+Version: 1.0.0
+Summary: An ultra-low latency kernel-level IPC event fabric for Node.js and Python microservices.
+Home-page: https://github.com/yourusername/cross-runtime-event-fabric
+Author: K E Sri Jhansi
+License: MIT
+Classifier: Programming Language :: Python :: 3
+Classifier: Programming Language :: Python :: 3.13
+Classifier: Operating System :: Microsoft :: Windows
+Classifier: Operating System :: POSIX :: Linux
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Dynamic: author
+Dynamic: classifier
+Dynamic: description
+Dynamic: description-content-type
+Dynamic: home-page
+Dynamic: license
+Dynamic: requires-python
+Dynamic: summary
+
+# Cross-Runtime Event Fabric
+
+This is a lightweight event-driven communication fabric designed to connect message streaming across different runtimes, specifically Node.js and Python. 
+
+The architecture allows a Node.js service to emit events that are processed by a Python backend broker. This setup is useful for decoupled microservices, machine learning model pipelines, and real-time data handling.
+
+
+## Key Features
+
+* Multi-Runtime Integration: Native SDK support for both Node.js and Python environments.
+* Decoupled Architecture: A central message broker handles event routing and delivery.
+* Telemetry: Integrated monitoring modules track system event streams and broker health.
+* Command Line Interface: Includes a built-in tool (fabric-cli.js) for terminal interaction and diagnostics.
+
+
+## Installation
+
+### Node.js Setup
+To add the event fabric to a Node.js project, install the package from the registry:
+
+```bash
+npm install @srijhansike/sri-jhansi-event-fabric
